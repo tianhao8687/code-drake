@@ -1,0 +1,142 @@
+{
+  "format": "animated WebP",
+  "fps": 25,
+  "pixel_frame_interpolation": false,
+  "generated_character_images": 0,
+  "source_anchor": {
+    "x": 512,
+    "baseline_y": 1024
+  },
+  "output_size": [
+    420,
+    420
+  ],
+  "actions": {
+    "young/eat": {
+      "duration_ms": 3240,
+      "rendered_frames": 81,
+      "path": "assets\\default_pet\\motion\\young\\eat.webp"
+    },
+    "egg/eat": {
+      "duration_ms": 3200,
+      "rendered_frames": 80,
+      "path": "assets\\default_pet\\motion\\egg\\eat.webp"
+    },
+    "cracked_egg/eat": {
+      "duration_ms": 3200,
+      "rendered_frames": 80,
+      "path": "assets\\default_pet\\motion\\cracked_egg\\eat.webp"
+    },
+    "hatchling/eat": {
+      "duration_ms": 3200,
+      "rendered_frames": 80,
+      "path": "assets\\default_pet\\motion\\hatchling\\eat.webp"
+    },
+    "adult/eat": {
+      "duration_ms": 3200,
+      "rendered_frames": 80,
+      "path": "assets\\default_pet\\motion\\adult\\eat.webp"
+    },
+    "giant/eat": {
+      "duration_ms": 3200,
+      "rendered_frames": 80,
+      "path": "assets\\default_pet\\motion\\giant\\eat.webp"
+    },
+    "egg/idle": {
+      "duration_ms": 2000,
+      "rendered_frames": 50,
+      "path": "assets\\default_pet\\motion\\egg\\idle.webp"
+    },
+    "cracked_egg/idle": {
+      "duration_ms": 2000,
+      "rendered_frames": 50,
+      "path": "assets\\default_pet\\motion\\cracked_egg\\idle.webp"
+    },
+    "hatchling/idle": {
+      "duration_ms": 2000,
+      "rendered_frames": 50,
+      "path": "assets\\default_pet\\motion\\hatchling\\idle.webp"
+    },
+    "young/idle": {
+      "duration_ms": 2000,
+      "rendered_frames": 50,
+      "path": "assets\\default_pet\\motion\\young\\idle.webp"
+    },
+    "adult/idle": {
+      "duration_ms": 2000,
+      "rendered_frames": 50,
+      "path": "assets\\default_pet\\motion\\adult\\idle.webp"
+    },
+    "giant/idle": {
+      "duration_ms": 2000,
+      "rendered_frames": 50,
+      "path": "assets\\default_pet\\motion\\giant\\idle.webp"
+    },
+    "egg/tap": {
+      "duration_ms": 2000,
+      "rendered_frames": 50,
+      "path": "assets\\default_pet\\motion\\egg\\tap.webp"
+    },
+    "cracked_egg/tap": {
+      "duration_ms": 2000,
+      "rendered_frames": 50,
+      "path": "assets\\default_pet\\motion\\cracked_egg\\tap.webp"
+    },
+    "hatchling/tap": {
+      "duration_ms": 2000,
+      "rendered_frames": 50,
+      "path": "assets\\default_pet\\motion\\hatchling\\tap.webp"
+    },
+    "young/tap": {
+      "duration_ms": 2000,
+      "rendered_frames": 50,
+      "path": "assets\\default_pet\\motion\\young\\tap.webp"
+    },
+    "adult/tap": {
+      "duration_ms": 2000,
+      "rendered_frames": 50,
+      "path": "assets\\default_pet\\motion\\adult\\tap.webp"
+    },
+    "giant/tap": {
+      "duration_ms": 2000,
+      "rendered_frames": 50,
+      "path": "assets\\default_pet\\motion\\giant\\tap.webp"
+    },
+    "young/ambient": {
+      "duration_ms": 2000,
+      "rendered_frames": 50,
+      "path": "assets\\default_pet\\motion\\young\\ambient.webp",
+      "generated_idle_variant": true
+    },
+    "adult/ambient": {
+      "duration_ms": 2000,
+      "rendered_frames": 50,
+      "path": "assets\\default_pet\\motion\\adult\\ambient.webp",
+      "generated_idle_variant": true
+    },
+    "giant/ambient": {
+      "duration_ms": 2000,
+      "rendered_frames": 50,
+      "path": "assets\\default_pet\\motion\\giant\\ambient.webp",
+      "generated_idle_variant": true
+    },
+    "egg/ambient": {
+      "duration_ms": 2000,
+      "rendered_frames": 50,
+      "path": "assets\\default_pet\\motion\\egg\\ambient.webp",
+      "generated_idle_variant": false
+    },
+    "cracked_egg/ambient": {
+      "duration_ms": 2000,
+      "rendered_frames": 50,
+      "path": "assets\\default_pet\\motion\\cracked_egg\\ambient.webp",
+      "generated_idle_variant": false
+    },
+    "hatchling/ambient": {
+      "duration_ms": 2000,
+      "rendered_frames": 50,
+      "path": "assets\\default_pet\\motion\\hatchling\\ambient.webp",
+      "generated_idle_variant": false
+    }
+  }
+}

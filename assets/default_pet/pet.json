@@ -1,0 +1,334 @@
+{
+  "name": "奶康康",
+  "version": 6,
+  "art_style": "original cream-and-orange dragon",
+  "background": "true transparent alpha",
+  "stages": [
+    {
+      "key": "egg",
+      "asset": "animations/egg/idle/idle_01.png"
+    },
+    {
+      "key": "cracked_egg",
+      "asset": "animations/cracked_egg/idle/idle_01.png"
+    },
+    {
+      "key": "hatchling",
+      "asset": "animations/hatchling/idle/idle_01.png"
+    },
+    {
+      "key": "young",
+      "asset": "animations/young/idle/idle_01.png"
+    },
+    {
+      "key": "adult",
+      "asset": "animations/adult/idle/idle_01.png"
+    },
+    {
+      "key": "giant",
+      "asset": "animations/giant/idle/idle_01.png"
+    }
+  ],
+  "animations": {
+    "egg": {
+      "idle": {
+        "frames": [
+          "animations/egg/idle/idle_01.png",
+          "animations/egg/idle/idle_02.png",
+          "animations/egg/idle/idle_03.png",
+          "animations/egg/idle/idle_04.png"
+        ],
+        "sequence": [
+          1,
+          2,
+          3,
+          4,
+          3,
+          2,
+          1
+        ],
+        "frame_interval_ms": 180,
+        "random_delay_ms": [
+          12000,
+          24000
+        ],
+        "breathing": {
+          "cycle_ms": 4400,
+          "max_scale": 1.012
+        }
+      },
+      "tap": {
+        "frames": [
+          "animations/egg/tap/tap_01.png",
+          "animations/egg/tap/tap_02.png",
+          "animations/egg/tap/tap_03.png",
+          "animations/egg/tap/tap_04.png",
+          "animations/egg/tap/tap_05.png"
+        ],
+        "frame_interval_ms": 135
+      },
+      "eat": {
+        "frames": [
+          "animations/egg/eat/eat_01.png",
+          "animations/egg/eat/eat_02.png",
+          "animations/egg/eat/eat_03.png",
+          "animations/egg/eat/eat_04.png",
+          "animations/egg/eat/eat_05.png",
+          "animations/egg/eat/eat_06.png",
+          "animations/egg/eat/eat_07.png"
+        ],
+        "frame_interval_ms": 145
+      }
+    },
+    "cracked_egg": {
+      "idle": {
+        "frames": [
+          "animations/cracked_egg/idle/idle_01.png",
+          "animations/cracked_egg/idle/idle_02.png",
+          "animations/cracked_egg/idle/idle_03.png",
+          "animations/cracked_egg/idle/idle_04.png"
+        ],
+        "sequence": [
+          1,
+          2,
+          3,
+          4,
+          3,
+          2,
+          1
+        ],
+        "frame_interval_ms": 180,
+        "random_delay_ms": [
+          12000,
+          24000
+        ],
+        "breathing": {
+          "cycle_ms": 4400,
+          "max_scale": 1.012
+        }
+      },
+      "tap": {
+        "frames": [
+          "animations/cracked_egg/tap/tap_01.png",
+          "animations/cracked_egg/tap/tap_02.png",
+          "animations/cracked_egg/tap/tap_03.png",
+          "animations/cracked_egg/tap/tap_04.png",
+          "animations/cracked_egg/tap/tap_05.png"
+        ],
+        "frame_interval_ms": 135
+      },
+      "eat": {
+        "frames": [
+          "animations/cracked_egg/eat/eat_01.png",
+          "animations/cracked_egg/eat/eat_02.png",
+          "animations/cracked_egg/eat/eat_03.png",
+          "animations/cracked_egg/eat/eat_04.png",
+          "animations/cracked_egg/eat/eat_05.png",
+          "animations/cracked_egg/eat/eat_06.png",
+          "animations/cracked_egg/eat/eat_07.png"
+        ],
+        "frame_interval_ms": 145
+      }
+    },
+    "hatchling": {
+      "idle": {
+        "frames": [
+          "animations/hatchling/idle/idle_01.png",
+          "animations/hatchling/idle/idle_02.png",
+          "animations/hatchling/idle/idle_03.png",
+          "animations/hatchling/idle/idle_04.png"
+        ],
+        "sequence": [
+          1,
+          2,
+          3,
+          4,
+          3,
+          2,
+          1
+        ],
+        "frame_interval_ms": 180,
+        "random_delay_ms": [
+          12000,
+          24000
+        ],
+        "breathing": {
+          "cycle_ms": 4400,
+          "max_scale": 1.012
+        }
+      },
+      "tap": {
+        "frames": [
+          "animations/hatchling/tap/tap_01.png",
+          "animations/hatchling/tap/tap_02.png",
+          "animations/hatchling/tap/tap_03.png",
+          "animations/hatchling/tap/tap_04.png",
+          "animations/hatchling/tap/tap_05.png"
+        ],
+        "frame_interval_ms": 135
+      },
+      "eat": {
+        "frames": [
+          "animations/hatchling/eat/eat_01.png",
+          "animations/hatchling/eat/eat_02.png",
+          "animations/hatchling/eat/eat_03.png",
+          "animations/hatchling/eat/eat_04.png",
+          "animations/hatchling/eat/eat_05.png",
+          "animations/hatchling/eat/eat_06.png",
+          "animations/hatchling/eat/eat_07.png"
+        ],
+        "frame_interval_ms": 145
+      }
+    },
+    "young": {
+      "idle": {
+        "frames": [
+          "animations/young/idle/idle_01.png",
+          "animations/young/idle/idle_02.png",
+          "animations/young/idle/idle_03.png",
+          "animations/young/idle/idle_04.png"
+        ],
+        "sequence": [
+          1,
+          2,
+          3,
+          4,
+          3,
+          2,
+          1
+        ],
+        "frame_interval_ms": 180,
+        "random_delay_ms": [
+          12000,
+          24000
+        ],
+        "breathing": {
+          "cycle_ms": 4400,
+          "max_scale": 1.012
+        }
+      },
+      "tap": {
+        "frames": [
+          "animations/young/tap/tap_01.png",
+          "animations/young/tap/tap_02.png",
+          "animations/young/tap/tap_03.png",
+          "animations/young/tap/tap_04.png",
+          "animations/young/tap/tap_05.png"
+        ],
+        "frame_interval_ms": 135
+      },
+      "eat": {
+        "frames": [
+          "animations/young/eat/eat_01.png",
+          "animations/young/eat/eat_02.png",
+          "animations/young/eat/eat_03.png",
+          "animations/young/eat/eat_04.png",
+          "animations/young/eat/eat_05.png",
+          "animations/young/eat/eat_06.png",
+          "animations/young/eat/eat_07.png"
+        ],
+        "frame_interval_ms": 145
+      }
+    },
+    "adult": {
+      "idle": {
+        "frames": [
+          "animations/adult/idle/idle_01.png",
+          "animations/adult/idle/idle_02.png",
+          "animations/adult/idle/idle_03.png",
+          "animations/adult/idle/idle_04.png"
+        ],
+        "sequence": [
+          1,
+          2,
+          3,
+          4,
+          3,
+          2,
+          1
+        ],
+        "frame_interval_ms": 180,
+        "random_delay_ms": [
+          12000,
+          24000
+        ],
+        "breathing": {
+          "cycle_ms": 4400,
+          "max_scale": 1.012
+        }
+      },
+      "tap": {
+        "frames": [
+          "animations/adult/tap/tap_01.png",
+          "animations/adult/tap/tap_02.png",
+          "animations/adult/tap/tap_03.png",
+          "animations/adult/tap/tap_04.png",
+          "animations/adult/tap/tap_05.png"
+        ],
+        "frame_interval_ms": 135
+      },
+      "eat": {
+        "frames": [
+          "animations/adult/eat/eat_01.png",
+          "animations/adult/eat/eat_02.png",
+          "animations/adult/eat/eat_03.png",
+          "animations/adult/eat/eat_04.png",
+          "animations/adult/eat/eat_05.png",
+          "animations/adult/eat/eat_06.png",
+          "animations/adult/eat/eat_07.png"
+        ],
+        "frame_interval_ms": 145
+      }
+    },
+    "giant": {
+      "idle": {
+        "frames": [
+          "animations/giant/idle/idle_01.png",
+          "animations/giant/idle/idle_02.png",
+          "animations/giant/idle/idle_03.png",
+          "animations/giant/idle/idle_04.png"
+        ],
+        "sequence": [
+          1,
+          2,
+          3,
+          4,
+          3,
+          2,
+          1
+        ],
+        "frame_interval_ms": 180,
+        "random_delay_ms": [
+          12000,
+          24000
+        ],
+        "breathing": {
+          "cycle_ms": 4400,
+          "max_scale": 1.012
+        }
+      },
+      "tap": {
+        "frames": [
+          "animations/giant/tap/tap_01.png",
+          "animations/giant/tap/tap_02.png",
+          "animations/giant/tap/tap_03.png",
+          "animations/giant/tap/tap_04.png",
+          "animations/giant/tap/tap_05.png"
+        ],
+        "frame_interval_ms": 135
+      },
+      "eat": {
+        "frames": [
+          "animations/giant/eat/eat_01.png",
+          "animations/giant/eat/eat_02.png",
+          "animations/giant/eat/eat_03.png",
+          "animations/giant/eat/eat_04.png",
+          "animations/giant/eat/eat_05.png",
+          "animations/giant/eat/eat_06.png",
+          "animations/giant/eat/eat_07.png"
+        ],
+        "frame_interval_ms": 145
+      }
+    }
+  }
+}
