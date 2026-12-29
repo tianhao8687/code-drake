@@ -216,16 +216,23 @@ class CodeDrakeApplication:
 
     def choose_project(self, *_args) -> None:
         initial = self.state.project_path or str(Path.home())
-        path = QFileDialog.getExistingDirectory(self.pet, "选择代码项目文件夹", initial)
+        path = QFileDialog.getExistingDirectory(
+            self.pet, "选择代码项目文件夹", initial,
+            QFileDialog.Option.ShowDirsOnly | QFileDialog.Option.DontResolveSymlinks,
+        )
         if not path:
             return
-        resolved = str(Path(path).resolve())
-        if resolved != self.state.project_path:
+        try:
+            selected = create_project_state(self.state, path)
+        except (OSError, ValueError) as exc:
+            QMessageBox.warning(self.pet, "无法选择项目", str(exc))
+            return
+        if Path(selected.project_path) != Path(self.state.project_path):
             self._cancel_active_scan()
-            self.state = create_project_state(self.state, resolved)
+            self.state = selected
             self.store.save(self.state)
             self._apply_state_to_ui()
-            logger.info("Project changed to %s", resolved)
+            logger.info("Project changed to %s", selected.project_path)
         self.refresh(manual=True)
 
     def refresh(self, *, manual: bool = True) -> None:
@@ -253,12 +260,7 @@ class CodeDrakeApplication:
         thread.start()
 
     def _scan_succeeded(self, result: ScanResult) -> None:
-        try:
-            result_path = Path(result.project_path).resolve()
-            state_path = Path(self.state.project_path).resolve()
-        except OSError:
-            return
-        if result_path != state_path:
+        if Path(result.project_path) != Path(self.state.project_path):
             logger.warning("Ignored stale scan result for %s", result.project_path)
             return
 

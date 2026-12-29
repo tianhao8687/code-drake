@@ -52,6 +52,17 @@ def is_link_or_reparse(path: Path) -> bool:
         return True
 
 
+def checked_project_root(project_path: str | Path) -> Path:
+    # Resolving first would hide links both in the selection and in its parents.
+    root = Path(project_path).expanduser().absolute()
+    for component in (*reversed(root.parents), root):
+        if is_link_or_reparse(component):
+            raise ValueError(f"项目路径不能包含链接或 Windows junction：{component}")
+    if not root.is_dir():
+        raise ValueError(f"项目目录不存在：{root}")
+    return root
+
+
 def _is_generated_or_minified(path: Path) -> bool:
     lower = path.name.casefold()
     if lower in SKIPPED_FILENAMES_CASEFOLD:
@@ -198,7 +209,7 @@ class IgnoreRules:
 
     @staticmethod
     def _load(path: Path) -> tuple[str, ...]:
-        if not path.is_file():
+        if is_link_or_reparse(path) or not path.is_file():
             return ()
         try:
             values = []
@@ -223,11 +234,7 @@ class IgnoreRules:
 
 def scan_project(project_path: str | Path, should_stop: StopCallback | None = None) -> ScanResult:
     started = time.perf_counter()
-    root = Path(project_path).expanduser().resolve()
-    if not root.exists() or not root.is_dir():
-        raise ValueError(f"项目目录不存在：{root}")
-    if is_link_or_reparse(root):
-        raise ValueError(f"项目根目录不能是链接或 Windows junction：{root}")
+    root = checked_project_root(project_path)
 
     total = 0
     source_files = 0

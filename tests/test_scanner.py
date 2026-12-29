@@ -78,6 +78,32 @@ class ScannerTests(unittest.TestCase):
             self.assertEqual(result.effective_loc, 0)
             self.assertGreaterEqual(result.skipped_links, 1)
 
+    def test_rejects_project_at_or_under_a_directory_link(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            target = Path(tmp) / "target"
+            (target / "subproject").mkdir(parents=True)
+            link = Path(tmp) / "link"
+            try:
+                link.symlink_to(target, target_is_directory=True)
+            except (OSError, NotImplementedError):
+                self.skipTest("symlinks unavailable")
+            for project in (link, link / "subproject"):
+                with self.subTest(project=project), self.assertRaises(ValueError):
+                    scan_project(project)
+
+    def test_does_not_read_linked_ignore_file(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "project"
+            root.mkdir()
+            (root / "main.py").write_text("answer = 42\n", encoding="utf-8")
+            outside = Path(tmp) / "external.txt"
+            outside.write_text("*.py\n", encoding="utf-8")
+            try:
+                (root / ".codehatchignore").symlink_to(outside)
+            except (OSError, NotImplementedError):
+                self.skipTest("symlinks unavailable")
+            self.assertEqual(scan_project(root).effective_loc, 1)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -2,10 +2,9 @@ from __future__ import annotations
 
 import datetime as dt
 from dataclasses import dataclass
-from pathlib import Path
 
 from .growth import stage_for_loc
-from .scanner import ScanResult
+from .scanner import ScanResult, checked_project_root
 from .state_store import AppState
 
 
@@ -20,10 +19,10 @@ class ScanOutcome:
 
 
 def create_project_state(previous: AppState, project_path: str) -> AppState:
-    resolved = str(Path(project_path).expanduser().resolve())
+    root = checked_project_root(project_path)
     return AppState(
-        project_path=resolved,
-        project_name=Path(resolved).name,
+        project_path=str(root),
+        project_name=root.name,
         window_x=previous.window_x,
         window_y=previous.window_y,
         auto_scan_minutes=previous.auto_scan_minutes,

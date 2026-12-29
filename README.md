@@ -45,7 +45,7 @@
 - Python 使用语法标记，排除注释和独立文档字符串。
 - 常见 C 风格、HTML、CSS、SQL、PowerShell 等语言会排除单行和块注释。
 - 排除 `.git`、`node_modules`、虚拟环境、构建产物、缓存、锁文件、source map、压缩文件和常见生成文件。
-- 拒绝跟随 symlink、Windows junction 和其他 reparse point。
+- 选择项目和扫描前都会检查项目目录及其上级目录。遇到符号链接、Windows 目录联接或其他重解析点时，请直接选择目标目录。扫描时会跳过链接，包括指向其他文件的 `.codehatchignore`。
 - 大于 5 MB 的单个源码文件默认跳过。
 - 只保存统计数字，不保存源码内容。
 
@@ -75,7 +75,7 @@ legacy/**
 .\.venv\Scripts\python.exe scripts\validate_assets.py
 ```
 
-当前回归套件：**34 项**。
+回归测试覆盖项目选择、扫描规则、成长阶段、存档恢复和桌宠交互。
 
 ## 打包并验证 EXE
 
@@ -86,7 +86,7 @@ legacy/**
 脚本会依次：
 
 1. 安装依赖
-2. 运行 34 项测试
+2. 运行回归测试
 3. 校验六张阶段 PNG 与 24 个 animated WebP 动作资源
 4. 清理旧构建并运行 PyInstaller
 5. 启动打包后的 EXE 做离屏 GUI 冒烟测试

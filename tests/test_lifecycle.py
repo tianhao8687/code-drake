@@ -12,6 +12,18 @@ def result(path: Path, loc: int) -> ScanResult:
 
 
 class LifecycleTests(unittest.TestCase):
+    def test_project_selection_rejects_link_before_saving_target(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            target = Path(tmp) / "target"
+            target.mkdir()
+            link = Path(tmp) / "link"
+            try:
+                link.symlink_to(target, target_is_directory=True)
+            except (OSError, NotImplementedError):
+                self.skipTest("symlinks unavailable")
+            with self.assertRaises(ValueError):
+                create_project_state(AppState(), str(link))
+
     def test_existing_large_project_unlocks_directly_without_growth_claim(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
